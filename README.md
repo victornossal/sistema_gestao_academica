@@ -1498,6 +1498,10 @@ Utilizamos STRING_AGG em conjunto com o GROUP BY para agrupar múltiplos
 telefones de um mesmo aluno em uma única linha, evitando registros duplicados. 
 Além disso, aplicamos o COALESCE na concatenação do endereço para omitir 
 a vírgula extra caso o campo opcional 'complemento' esteja nulo.
+A função COALESCE retorna o primeiro valor não NULL de uma lista de expressões,
+avaliadas da esquerda para a direita. Se todos os argumentos forem NULL,
+ela devolve NULL.
+O || é um operador para concetenar texto. NULL || ', ' = NULL.
 */
 
 SELECT
